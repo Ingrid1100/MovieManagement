@@ -1,0 +1,32 @@
+<Records>
+  <Film>
+    <Title>Inception</Title>
+    <ReleaseDate>2010-07-16</ReleaseDate>
+    <MovieType>artistic</MovieType>
+    <Category>action</Category>
+</Film>
+  <Film>
+    <Title>Mr. & Mrs. Smith</Title>
+    <ReleaseDate>2005-06-07</ReleaseDate>
+    <MovieType>artistic</MovieType>
+    <Category>action</Category>
+</Film>
+  <Film>
+    <Title>Suicide Squad</Title>
+    <ReleaseDate>2016-08-05</ReleaseDate>
+    <MovieType>artistic</MovieType>
+    <Category>action</Category>
+</Film>
+  <Film>
+    <Title>Castle</Title>
+    <ReleaseDate>2009-03-09</ReleaseDate>
+    <MovieType>serial</MovieType>
+    <Category>action</Category>
+</Film>
+  <Film>
+    <Title>The Flash</Title>
+    <ReleaseDate>2014-10-07</ReleaseDate>
+    <MovieType>serial</MovieType>
+    <Category>action</Category>
+</Film>
+</Records>

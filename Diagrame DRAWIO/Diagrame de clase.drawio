@@ -1,0 +1,849 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36" version="27.0.6" pages="6">
+  <diagram id="DaXP4ERWymy8dcv6uxfY" name="Users">
+    <mxGraphModel dx="1737" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-7" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="50" y="30" width="530" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-8" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="640" y="400" width="340" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-9" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="60" y="540" width="350" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-10" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="280" y="60" width="280" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-11" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="51" width="380" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-12" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;UserController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserController(UserInfrastructure): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- userService: UserService&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addUser(User): ResponseEntity&amp;lt;String&amp;gt;&lt;br/&gt;+ deleteUser(int): boolean&lt;br/&gt;+ filterByType(String): List&amp;lt;User&amp;gt;&lt;br/&gt;+ exportUsersToCSV(): ResponseEntity&amp;lt;String&amp;gt;&lt;br/&gt;+ login(LoginRequest): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ updateUser(User, String): boolean&lt;br/&gt;+ getUsers(): List&amp;lt;User&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="70" y="580" width="310" height="277" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-13" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;UserRepository&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addUser(User): boolean&lt;br/&gt;+ getUsersByType(String): List&amp;lt;User&amp;gt;&lt;br/&gt;+ deleteUser(int): boolean&lt;br/&gt;+ updateUser(User): boolean&lt;br/&gt;+ getUsers(): List&amp;lt;User&amp;gt;&lt;br/&gt;+ getUserByEmailAndPassword(String, String): User&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="290" y="106" width="250" height="192" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-14" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;User&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ User(int, String, String, String, String, UserType): &lt;br/&gt;+ User(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- userType: UserType&lt;br/&gt;- idUser: int&lt;br/&gt;- email: String&lt;br/&gt;- phoneNumber: String&lt;br/&gt;- name: String&lt;br/&gt;- password: String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="60" y="73" width="195" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-15" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;UserType&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserType(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ EMPLOYEE: &lt;br/&gt;+ ADMIN: &lt;br/&gt;+ MANAGER: &lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#b1ddf0;strokeColor=#10739e;" vertex="1" parent="1">
+          <mxGeometry x="70" y="320" width="128" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-16" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;UserService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserService(UserRepository): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- userRepository: UserRepository&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ login(String, String): User&lt;br/&gt;+ exportToCSV(): ResponseEntity&amp;lt;String&amp;gt;&lt;br/&gt;+ getUsers(): List&amp;lt;User&amp;gt;&lt;br/&gt;+ filterByUserType(String): List&amp;lt;User&amp;gt;&lt;br/&gt;+ updateUser(User): boolean&lt;br/&gt;+ deleteUser(int): boolean&lt;br/&gt;+ addUser(User): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="660" y="440" width="299" height="275" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-17" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;UserInfrastructure&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserInfrastructure(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ deleteUser(int): boolean&lt;br/&gt;+ updateUser(User): boolean&lt;br/&gt;+ addUser(User): boolean&lt;br/&gt;+ getUsers(): List&amp;lt;User&amp;gt;&lt;br/&gt;+ getUsersByType(String): List&amp;lt;User&amp;gt;&lt;br/&gt;+ getUserByEmailAndPassword(String, String): User&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="650" y="95" width="360" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-18" value="Domain" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="44" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-19" value="Contracts" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="80" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-20" value="Infrastructure" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="67" width="80" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-21" value="Controller" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="557" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-23" value="Service" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="414" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-24" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-17" target="Jo7K4AJR2BIUEiw7VE1u-13">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="480" y="330" as="sourcePoint" />
+            <mxPoint x="640" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-26" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-12" target="Jo7K4AJR2BIUEiw7VE1u-16">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="480" y="480" as="sourcePoint" />
+            <mxPoint x="640" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-27" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-16" target="Jo7K4AJR2BIUEiw7VE1u-13">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="570" y="600" as="sourcePoint" />
+            <mxPoint x="640" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-28" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-16" target="Jo7K4AJR2BIUEiw7VE1u-14">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="615" y="495" as="sourcePoint" />
+            <mxPoint x="420" y="305" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="230" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-29" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-17" target="Jo7K4AJR2BIUEiw7VE1u-14">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="480" y="330" as="sourcePoint" />
+            <mxPoint x="640" y="330" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="830" y="30" />
+              <mxPoint x="206" y="30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-30" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-12" target="Jo7K4AJR2BIUEiw7VE1u-17">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="480" y="480" as="sourcePoint" />
+            <mxPoint x="640" y="480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1080" y="788" />
+              <mxPoint x="1080" y="253" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-31" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-12" target="Jo7K4AJR2BIUEiw7VE1u-14">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="480" y="480" as="sourcePoint" />
+            <mxPoint x="640" y="480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="30" y="649" />
+              <mxPoint x="30" y="247" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Jo7K4AJR2BIUEiw7VE1u-33" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Jo7K4AJR2BIUEiw7VE1u-15" target="Jo7K4AJR2BIUEiw7VE1u-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="530" y="360" as="sourcePoint" />
+            <mxPoint x="580" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="KC2WkSxXzCXjiY1eIjkK" name="Films">
+    <mxGraphModel dx="2906" dy="1777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-1" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="-690" y="-300" width="660" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-2" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=30;tabHeight=20;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="20" y="-290" width="430" height="550" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-3" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="-200" y="420" width="470" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-4" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-690" y="420" width="420" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-5" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-450" y="-260" width="400" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-6" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorFilm&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorFilm(): &lt;br/&gt;+ ActorFilm(int, int, String): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- idFilm: int&lt;br/&gt;- idActor: int&lt;br/&gt;- idActorFilm: int&lt;br/&gt;- role: String&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; idActor: int&lt;br/&gt; idActorFilm: int&lt;br/&gt; idFilm: int&lt;br/&gt; role: String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-670" y="-260" width="186" height="192" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-7" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorFilmController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorFilmController(ActorFilmInfrastructure): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getFilmsByActor(int): List&amp;lt;ActorFilm&amp;gt;&lt;br/&gt;+ deleteActorFilm(int): boolean&lt;br/&gt;+ updateActorFilm(ActorFilm, String): boolean&lt;br/&gt;+ addActorFilm(ActorFilm): ResponseEntity&amp;lt;String&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; allActorFilms: ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt; movieNameMap: ResponseEntity&amp;lt;?&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-180" y="460" width="358" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-8" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorFilmInfrastructure&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorFilmInfrastructure(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ deleteActorFilm(int): boolean&lt;br/&gt;+ updateActorFilm(ActorFilm): boolean&lt;br/&gt;+ getFilmsForActor(int): List&amp;lt;ActorFilm&amp;gt;&lt;br/&gt;+ addActorFilm(ActorFilm): boolean&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; movieNameMap: Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt; actorFilms: List&amp;lt;ActorFilm&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="40" y="-231" width="288" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-9" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;ActorFilmRepository&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addActorFilm(ActorFilm): boolean&lt;br/&gt;+ updateActorFilm(ActorFilm): boolean&lt;br/&gt;+ getFilmsForActor(int): List&amp;lt;ActorFilm&amp;gt;&lt;br/&gt;+ deleteActorFilm(int): boolean&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; movieNameMap: Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt; actorFilms: List&amp;lt;ActorFilm&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-430" y="-220" width="288" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-10" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorFilmService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorFilmService(ActorFilmRepository): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ updateActorFilm(ActorFilm): boolean&lt;br/&gt;+ addActorFilm(ActorFilm): boolean&lt;br/&gt;+ deleteActorFilm(int): boolean&lt;br/&gt;+ getActorFilmsByName(int): List&amp;lt;ActorFilm&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; movieNameMap: Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt; allActorFilms: List&amp;lt;ActorFilm&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-670" y="460" width="318" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-11" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Film&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Film(int, String, Date, MovieType, Category, int, int, int, String, String, String): &lt;br/&gt;+ Film(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- movieType: MovieType&lt;br/&gt;- title: String&lt;br/&gt;- releaseDate: Date&lt;br/&gt;- category: Category&lt;br/&gt;- idProducer: int&lt;br/&gt;- image3: String&lt;br/&gt;- image1: String&lt;br/&gt;- image2: String&lt;br/&gt;- idRegizor: int&lt;br/&gt;- idScenarist: int&lt;br/&gt;- idFilm: int&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; category: Category&lt;br/&gt; idProducer: int&lt;br/&gt; title: String&lt;br/&gt; idFilm: int&lt;br/&gt; movieType: MovieType&lt;br/&gt; idScenarist: int&lt;br/&gt; idRegizor: int&lt;br/&gt; image3: String&lt;br/&gt; image2: String&lt;br/&gt; image1: String&lt;br/&gt; releaseDate: Date&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-663" y="-40" width="179" height="341" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-12" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmController(FilmInfrastructure): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getMoviesByProducerId(int): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getMoviesByScenaristId(int): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ addFilm(Film): ResponseEntity&amp;lt;String&amp;gt;&lt;br/&gt;+ searchFilmByTitle(String): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ updateFilm(Film, String): boolean&lt;br/&gt;+ deleteFilm(int): boolean&lt;br/&gt;+ getMoviesByRegizorId(int): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getFilteredFilms(String, String, String): ResponseEntity&amp;lt;?&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; allFilms: ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt; allCategories: ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt; allMovieTypes: ResponseEntity&amp;lt;?&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-180" y="650" width="414" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-13" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmInfrastructure&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmInfrastructure(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addFilm(Film): boolean&lt;br/&gt;+ getFilteredFilms(String, String, String): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ deleteFilm(int): boolean&lt;br/&gt;+ getMoviesByScenaristId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ updateFilm(Film): boolean&lt;br/&gt;+ getMoviesByProducerId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ searchFilmByTitle(String): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ getMoviesByRegizorId(int): List&amp;lt;String&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; allCategories: List&amp;lt;String&amp;gt;&lt;br/&gt; allMovieTypes: List&amp;lt;String&amp;gt;&lt;br/&gt; films: List&amp;lt;Film&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="40" y="-40" width="359" height="257" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-14" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;FilmRepository&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ searchFilmByTitle(String): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ updateFilm(Film): boolean&lt;br/&gt;+ deleteFilm(int): boolean&lt;br/&gt;+ getMoviesByScenaristId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getMoviesByProducerId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getFilteredFilms(String, String, String): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ addFilm(Film): boolean&lt;br/&gt;+ getMoviesByRegizorId(int): List&amp;lt;String&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; allCategories: List&amp;lt;String&amp;gt;&lt;br/&gt; allMovieTypes: List&amp;lt;String&amp;gt;&lt;br/&gt; films: List&amp;lt;Film&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-430" y="-47.5" width="359" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-15" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmService(FilmRepository): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addFilm(Film): boolean&lt;br/&gt;+ getMoviesByScenaristId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ updateFilm(Film): boolean&lt;br/&gt;+ searchFilmByTitle(String): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ deleteFilm(int): boolean&lt;br/&gt;+ getMoviesByRegizorId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getMoviesByProducerId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getFilteredFilms(String, String, String): List&amp;lt;Film&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt; allCategories: List&amp;lt;String&amp;gt;&lt;br/&gt; allMovieTypes: List&amp;lt;String&amp;gt;&lt;br/&gt; allFilms: List&amp;lt;Film&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="-670" y="640" width="359" height="257" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-16" value="Domain" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-670" y="-286" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-17" value="Contracts" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-430" y="-246" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-18" value="Infrastructure" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="-260" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-19" value="Service" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-670" y="434" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="aP5uIsQ9Ax9AhGf7wcPQ-20" value="Controller" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-170" y="434" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-2" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-13" target="aP5uIsQ9Ax9AhGf7wcPQ-14">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="20" as="sourcePoint" />
+            <mxPoint y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-3" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-8" target="aP5uIsQ9Ax9AhGf7wcPQ-9">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="50" y="99" as="sourcePoint" />
+            <mxPoint x="-61" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-4" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-13" target="aP5uIsQ9Ax9AhGf7wcPQ-11">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="20" as="sourcePoint" />
+            <mxPoint y="20" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-190" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-5" value="" style="endArrow=openThin;endFill=0;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-8" target="aP5uIsQ9Ax9AhGf7wcPQ-6">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="60" y="109" as="sourcePoint" />
+            <mxPoint x="-51" y="90" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-40" y="-320" />
+              <mxPoint x="-380" y="-320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-6" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-7" target="aP5uIsQ9Ax9AhGf7wcPQ-8">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="20" as="sourcePoint" />
+            <mxPoint y="20" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="470" y="540" />
+              <mxPoint x="470" y="-147" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-7" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-12" target="aP5uIsQ9Ax9AhGf7wcPQ-13">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="350" as="sourcePoint" />
+            <mxPoint y="350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="470" y="710" />
+              <mxPoint x="470" y="89" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-8" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-15" target="aP5uIsQ9Ax9AhGf7wcPQ-14">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="350" as="sourcePoint" />
+            <mxPoint y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-9" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=230;exitDy=14;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-4" target="aP5uIsQ9Ax9AhGf7wcPQ-9">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-150" y="360" as="sourcePoint" />
+            <mxPoint x="10" y="360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-460" y="-130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-10" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-12" target="aP5uIsQ9Ax9AhGf7wcPQ-15">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="520" as="sourcePoint" />
+            <mxPoint y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-11" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-7" target="aP5uIsQ9Ax9AhGf7wcPQ-10">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="520" as="sourcePoint" />
+            <mxPoint y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-12" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=-0.004;exitY=0.451;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-15" target="aP5uIsQ9Ax9AhGf7wcPQ-11">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-160" y="520" as="sourcePoint" />
+            <mxPoint y="520" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-730" y="756" />
+              <mxPoint x="-730" y="216" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-13" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-12" target="aP5uIsQ9Ax9AhGf7wcPQ-11">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-140" y="370" as="sourcePoint" />
+            <mxPoint x="20" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-76" y="950" />
+              <mxPoint x="-730" y="950" />
+              <mxPoint x="-730" y="131" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-14" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-10" target="aP5uIsQ9Ax9AhGf7wcPQ-6">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-130" y="380" as="sourcePoint" />
+            <mxPoint x="30" y="380" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-730" y="502" />
+              <mxPoint x="-730" y="-116" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vtBP46iqgVPaEPsh1J5M-15" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="aP5uIsQ9Ax9AhGf7wcPQ-7" target="aP5uIsQ9Ax9AhGf7wcPQ-6">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-120" y="390" as="sourcePoint" />
+            <mxPoint x="40" y="390" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1" y="400" />
+              <mxPoint x="-730" y="400" />
+              <mxPoint x="-730" y="-164" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="a_rumFNr96w62BWULIni" name="Actor">
+    <mxGraphModel dx="915" dy="2794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-21" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="-800" width="1080" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-22" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="-770" width="720" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-23" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="-176" width="740" height="536" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-24" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1990" y="-160" width="710" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-25" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="430" width="1480" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-26" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Actor&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Actor(int, String, Date, String, String): &lt;br/&gt;+ Actor(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getBirthDate(): Date&lt;br/&gt;+ setIdActor(int): void&lt;br/&gt;+ setNationality(String): void&lt;br/&gt;+ getImage(): String&lt;br/&gt;+ setImage(String): void&lt;br/&gt;+ toString(): String&lt;br/&gt;+ setBirthDate(Date): void&lt;br/&gt;+ getNationality(): String&lt;br/&gt;+ getName(): String&lt;br/&gt;+ getIdActor(): int&lt;br/&gt;+ setName(String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1192" y="-440" width="268" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-27" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorController(ActorInfrastructure): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ updateActor(Actor, String): boolean&lt;br/&gt;+ deleteActor(int): boolean&lt;br/&gt;+ getAllActors(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getActorNameMap(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ addActor(Actor): ResponseEntity&amp;lt;String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1948" y="488" width="290" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-28" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorInfrastructure&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorInfrastructure(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getActors(): List&amp;lt;Actor&amp;gt;&lt;br/&gt;+ getActorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ addActor(Actor): boolean&lt;br/&gt;+ updateActor(Actor): boolean&lt;br/&gt;+ deleteActor(int): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="2022" y="139" width="292" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-29" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;ActorRepository&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getActors(): List&amp;lt;Actor&amp;gt;&lt;br/&gt;+ addActor(Actor): boolean&lt;br/&gt;+ updateActor(Actor): boolean&lt;br/&gt;+ getActorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ deleteActor(int): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="-510" width="314" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-30" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorService(ActorRepository): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ deleteActor(int): boolean&lt;br/&gt;+ getAllActors(): List&amp;lt;Actor&amp;gt;&lt;br/&gt;+ updateActor(Actor): boolean&lt;br/&gt;+ addActor(Actor): boolean&lt;br/&gt;+ getActorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="-141" width="310" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-31" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Producer&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Producer(int, String, String): &lt;br/&gt;+ Producer(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getEmail(): String&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ setEmail(String): void&lt;br/&gt;+ getIdProducer(): int&lt;br/&gt;+ setIdProducer(int): void&lt;br/&gt;+ getName(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="-660" width="208" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-32" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ProducerController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ProducerController(ProducerInfrastructure): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ updateProducer(Producer, String): boolean&lt;br/&gt;+ getAllProducersName(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getMovieNameMap(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ addProducer(Producer): ResponseEntity&amp;lt;String&amp;gt;&lt;br/&gt;+ deleteProducer(int): boolean&lt;br/&gt;+ getAllProducers(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getProducerNameMap(): ResponseEntity&amp;lt;?&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="2290" y="480" width="350" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-33" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ProducerInfrastructure&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ProducerInfrastructure(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addProducer(Producer): boolean&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getProducers(): List&amp;lt;Producer&amp;gt;&lt;br/&gt;+ getProducerNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ updateProducer(Producer): boolean&lt;br/&gt;+ deleteProducer(int): boolean&lt;br/&gt;+ getAllProducersName(): List&amp;lt;String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="2353" y="128" width="317" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-34" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;ProducerRepository&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getProducerNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ updateProducer(Producer): boolean&lt;br/&gt;+ deleteProducer(int): boolean&lt;br/&gt;+ getAllProducersName(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ addProducer(Producer): boolean&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getProducers(): List&amp;lt;Producer&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="-730" width="335" height="207" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-35" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ProducerService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ProducerService(ProducerRepository): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getAllProducersName(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getAllProducers(): List&amp;lt;Producer&amp;gt;&lt;br/&gt;+ getProducerNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ addProducer(Producer): boolean&lt;br/&gt;+ deleteProducer(int): boolean&lt;br/&gt;+ updateProducer(Producer): boolean&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="110" width="335" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-36" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Regizor&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Regizor(int, String, Date, String, String): &lt;br/&gt;+ Regizor(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ setBirthDate(Date): void&lt;br/&gt;+ setNationality(String): void&lt;br/&gt;+ getNationality(): String&lt;br/&gt;+ getBirthDate(): Date&lt;br/&gt;+ setIdRegizor(int): void&lt;br/&gt;+ getName(): String&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ setImage(String): void&lt;br/&gt;+ getIdRegizor(): int&lt;br/&gt;+ getImage(): String&lt;br/&gt;+ toString(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="-550" width="280" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-37" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RegizorController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ RegizorController(RegizorInfrastructure): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ updateRegizor(Regizor, String): boolean&lt;br/&gt;+ addRegizor(Regizor): ResponseEntity&amp;lt;String&amp;gt;&lt;br/&gt;+ getMovieNameMap(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getAllRegizorsName(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getRegizorNameMap(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ deleteRegizor(int): boolean&lt;br/&gt;+ getAllRegizors(): ResponseEntity&amp;lt;?&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1592" y="480" width="323" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-38" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RegizorInfrastructure&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ RegizorInfrastructure(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ deleteRegizor(int): boolean&lt;br/&gt;+ getRegizors(): List&amp;lt;Regizor&amp;gt;&lt;br/&gt;+ updateRegizor(Regizor): boolean&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ addRegizor(Regizor): boolean&lt;br/&gt;+ getRegizorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getAllRegizorsName(): List&amp;lt;String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="2343" y="-122" width="327" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-39" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;RegizorRepository&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getRegizorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ deleteRegizor(int): boolean&lt;br/&gt;+ updateRegizor(Regizor): boolean&lt;br/&gt;+ getRegizors(): List&amp;lt;Regizor&amp;gt;&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getAllRegizorsName(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ addRegizor(Regizor): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1883" y="-510" width="327" height="207" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-40" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RegizorService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ RegizorService(RegizorRepository): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getRegizorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getAllRegizorsName(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ updateRegizor(Regizor): boolean&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getAllRegizors(): List&amp;lt;Regizor&amp;gt;&lt;br/&gt;+ deleteRegizor(int): boolean&lt;br/&gt;+ addRegizor(Regizor): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="-141" width="327" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-41" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Scenarist&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Scenarist(int, String, Date, String, String): &lt;br/&gt;+ Scenarist(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getName(): String&lt;br/&gt;+ setIdScenarist(int): void&lt;br/&gt;+ toString(): String&lt;br/&gt;+ setNationality(String): void&lt;br/&gt;+ getNationality(): String&lt;br/&gt;+ getIdScenarist(): int&lt;br/&gt;+ getImage(): String&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ setBirthDate(Date): void&lt;br/&gt;+ setImage(String): void&lt;br/&gt;+ getBirthDate(): Date&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="-760" width="290" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-42" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ScenaristController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ScenaristController(ScenaristInfrastructure): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ deleteScenarist(int): boolean&lt;br/&gt;+ getScenaristNameMap(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ updateScenarist(Scenarist, String): boolean&lt;br/&gt;+ addScenarist(Scenarist): ResponseEntity&amp;lt;String&amp;gt;&lt;br/&gt;+ getMovieNameMap(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getAllScenarists(): ResponseEntity&amp;lt;?&amp;gt;&lt;br/&gt;+ getAllScenaristsName(): ResponseEntity&amp;lt;?&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1212" y="480" width="338" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-43" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ScenaristInfrastructure&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ScenaristInfrastructure(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ updateScenarist(Scenarist): boolean&lt;br/&gt;+ getAllScenaristsName(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ deleteScenarist(int): boolean&lt;br/&gt;+ addScenarist(Scenarist): boolean&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getScenaristNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getScenarists(): List&amp;lt;Scenarist&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="-122" width="316" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-44" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;ScenaristRepository&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getScenaristNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getAllScenaristsName(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ deleteScenarist(int): boolean&lt;br/&gt;+ getScenarists(): List&amp;lt;Scenarist&amp;gt;&lt;br/&gt;+ addScenarist(Scenarist): boolean&lt;br/&gt;+ updateScenarist(Scenarist): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1900" y="-730" width="338" height="207" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-45" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ScenaristService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ScenaristService(ScenaristRepository): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ updateScenarist(Scenarist): boolean&lt;br/&gt;+ getScenaristNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ deleteScenarist(int): boolean&lt;br/&gt;+ getAllScenarists(): List&amp;lt;Scenarist&amp;gt;&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getAllScenaristsName(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ addScenarist(Scenarist): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="110" width="338" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-46" value="Domain" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="-786" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-47" value="Contracts" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="-756" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-49" value="Service" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="-160" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-50" value="Infrastructure" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="-148" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-51" value="Controller" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="440" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-57" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=375;exitDy=14;exitPerimeter=0;entryX=0;entryY=0;entryDx=1080;entryDy=408.5;entryPerimeter=0;" edge="1" parent="1" source="O5f37QS6YZIjCgWTbJ1C-24" target="O5f37QS6YZIjCgWTbJ1C-21">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="2420" y="-330" as="sourcePoint" />
+            <mxPoint x="2580" y="-330" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2340" y="-370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-58" value="4" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="2290" y="-400" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-59" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=40;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="O5f37QS6YZIjCgWTbJ1C-24" target="O5f37QS6YZIjCgWTbJ1C-21">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="2070" y="-220" as="sourcePoint" />
+            <mxPoint x="2230" y="-220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-60" value="4" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="-232" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-61" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=760;exitDy=14;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="O5f37QS6YZIjCgWTbJ1C-25" target="O5f37QS6YZIjCgWTbJ1C-24">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1710" y="-50" as="sourcePoint" />
+            <mxPoint x="1870" y="-50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-62" value="4" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="2105" y="398" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-63" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=390;exitDy=14;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="O5f37QS6YZIjCgWTbJ1C-23" target="O5f37QS6YZIjCgWTbJ1C-22">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1710" y="-50" as="sourcePoint" />
+            <mxPoint x="1870" y="-50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-64" value="4" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1615" y="-222" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-65" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=390;exitDy=14;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="O5f37QS6YZIjCgWTbJ1C-23" target="O5f37QS6YZIjCgWTbJ1C-21">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1710" y="-250" as="sourcePoint" />
+            <mxPoint x="1870" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-66" value="4" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1455" y="-242" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-67" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=760;exitDy=14;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="O5f37QS6YZIjCgWTbJ1C-25" target="O5f37QS6YZIjCgWTbJ1C-23">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1710" y="150" as="sourcePoint" />
+            <mxPoint x="1870" y="150" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1770" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-68" value="4" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1785" y="388" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-69" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0;exitY=0;exitDx=1480;exitDy=157;exitPerimeter=0;entryX=0;entryY=0;entryDx=560;entryDy=14;entryPerimeter=0;" edge="1" parent="1" source="O5f37QS6YZIjCgWTbJ1C-25" target="O5f37QS6YZIjCgWTbJ1C-21">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1710" y="150" as="sourcePoint" />
+            <mxPoint x="1870" y="150" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2740" y="587" />
+              <mxPoint x="2710" y="-820" />
+              <mxPoint x="1740" y="-820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="O5f37QS6YZIjCgWTbJ1C-70" value="4" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1775" y="-852" width="30" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="5x30s0nupdglA6WM-7-d" name="Model">
+    <mxGraphModel dx="2084" dy="1140" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cDrbXae1u6vzLqlQSwPh-316" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200.5" y="203.60000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDrbXae1u6vzLqlQSwPh-317" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="203.50000000000023" y="859.0799999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cDrbXae1u6vzLqlQSwPh-318" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=open;endFill=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="235.99999999999977" y="1050.16" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-65" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="60" y="50" width="1730" height="2490" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-66" value="Model" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="70" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-67" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;" parent="1" vertex="1">
+          <mxGeometry x="70" y="96" width="740" height="704" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-68" value="DTO" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="110" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-69" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Actor&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Actor(String, Date, String, String, List&amp;lt;ActorFilm&amp;gt;): &lt;br/&gt;+ Actor(String, Date, String, String): &lt;br/&gt;+ Actor(): &lt;br/&gt;+ Actor(int, String, Date, String, String, List&amp;lt;ActorFilm&amp;gt;): &lt;br/&gt;+ Actor(int, String, Date, String, String): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getActorFilmList(): List&amp;lt;ActorFilm&amp;gt;&lt;br/&gt;+ setBirthDate(Date): void&lt;br/&gt;+ getName(): String&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ setIdActor(int): void&lt;br/&gt;+ toString(): String&lt;br/&gt;+ getBirthDate(): Date&lt;br/&gt;+ getImage(): String&lt;br/&gt;+ setImage(String): void&lt;br/&gt;+ setNationality(String): void&lt;br/&gt;+ setActorFilmList(List&amp;lt;ActorFilm&amp;gt;): void&lt;br/&gt;+ getIdActor(): int&lt;br/&gt;+ getNationality(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="80.5" y="136" width="359" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-70" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorFilm&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorFilm(int, int, int, String): &lt;br/&gt;+ ActorFilm(int, int, String): &lt;br/&gt;+ ActorFilm(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getIdActorFilm(): int&lt;br/&gt;+ getRole(): String&lt;br/&gt;+ getIdActor(): int&lt;br/&gt;+ setIdFilm(int): void&lt;br/&gt;+ setRole(String): void&lt;br/&gt;+ setIdActor(int): void&lt;br/&gt;+ getIdFilm(): int&lt;br/&gt;+ setIdActorFilm(int): void&lt;br/&gt;+ toString(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="100" y="660" width="218" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-71" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Film&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Film(int, String, Date, String, String, int, int, int, String, String, String): &lt;br/&gt;+ Film(): &lt;br/&gt;+ Film(int, String, Date, MovieType, Category, List&amp;lt;ActorFilm&amp;gt;, int, int, int, String, String, String): &lt;br/&gt;+ Film(String, Date, MovieType, Category, List&amp;lt;ActorFilm&amp;gt;, int, int, int, String, String, String): &lt;br/&gt;+ Film(int, String, Date, MovieType, Category, int, int, int, String, String, String): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ setTitle(String): void&lt;br/&gt;+ setIdFilm(int): void&lt;br/&gt;+ getImage3(): String&lt;br/&gt;+ setImage2(String): void&lt;br/&gt;+ getImage2(): String&lt;br/&gt;+ getIdRegizor(): int&lt;br/&gt;+ toString(): String&lt;br/&gt;+ setReleaseDate(Date): void&lt;br/&gt;+ setIdRegizor(int): void&lt;br/&gt;+ getImage1(): String&lt;br/&gt;+ getMovieType(): MovieType&lt;br/&gt;+ getCategory(): Category&lt;br/&gt;+ getTitle(): String&lt;br/&gt;+ getIdProducer(): int&lt;br/&gt;+ getIdFilm(): int&lt;br/&gt;+ setActors(List&amp;lt;ActorFilm&amp;gt;): void&lt;br/&gt;+ setIdProducer(int): void&lt;br/&gt;+ setIdScenarist(int): void&lt;br/&gt;+ setImage1(String): void&lt;br/&gt;+ setMovieType(MovieType): void&lt;br/&gt;+ setCategory(Category): void&lt;br/&gt;+ getReleaseDate(): Date&lt;br/&gt;+ getIdScenarist(): int&lt;br/&gt;+ setImage3(String): void&lt;br/&gt;+ getActors(): List&amp;lt;ActorFilm&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="80.5" y="311" width="319" height="159" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-72" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Producer&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Producer(int, String, String, List&amp;lt;String&amp;gt;): &lt;br/&gt;+ Producer(int, String, String): &lt;br/&gt;+ Producer(): &lt;br/&gt;+ Producer(String, String, List&amp;lt;String&amp;gt;): &lt;br/&gt;+ Producer(String, String): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ toString(): String&lt;br/&gt;+ setEmail(String): void&lt;br/&gt;+ getFilmList(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ setFilmList(List&amp;lt;String&amp;gt;): void&lt;br/&gt;+ getIdProducer(): int&lt;br/&gt;+ setIdProducer(int): void&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ getName(): String&lt;br/&gt;+ getEmail(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="89.5" y="491" width="287" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-73" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Regizor&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Regizor(int, String, Date, String, String, List&amp;lt;String&amp;gt;): &lt;br/&gt;+ Regizor(String, Date, String, String, List&amp;lt;String&amp;gt;): &lt;br/&gt;+ Regizor(int, String, Date, String, String): &lt;br/&gt;+ Regizor(): &lt;br/&gt;+ Regizor(String, Date, String, String): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getNationality(): String&lt;br/&gt;+ setImage(String): void&lt;br/&gt;+ getIdRegizor(): int&lt;br/&gt;+ toString(): String&lt;br/&gt;+ setIdRegizor(int): void&lt;br/&gt;+ getFilmList(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ setFilmList(List&amp;lt;String&amp;gt;): void&lt;br/&gt;+ setBirthDate(Date): void&lt;br/&gt;+ getName(): String&lt;br/&gt;+ getImage(): String&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ getBirthDate(): Date&lt;br/&gt;+ setNationality(String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="399.5" y="501" width="375" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-74" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Scenarist&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Scenarist(String, Date, String, String): &lt;br/&gt;+ Scenarist(String, Date, String, String, List&amp;lt;String&amp;gt;): &lt;br/&gt;+ Scenarist(int, String, Date, String, String, List&amp;lt;String&amp;gt;): &lt;br/&gt;+ Scenarist(): &lt;br/&gt;+ Scenarist(int, String, Date, String, String): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getFilmList(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ setIdScenarist(int): void&lt;br/&gt;+ getNationality(): String&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ getName(): String&lt;br/&gt;+ setNationality(String): void&lt;br/&gt;+ getIdScenarist(): int&lt;br/&gt;+ getBirthDate(): Date&lt;br/&gt;+ setBirthDate(Date): void&lt;br/&gt;+ toString(): String&lt;br/&gt;+ setImage(String): void&lt;br/&gt;+ setFilmList(List&amp;lt;String&amp;gt;): void&lt;br/&gt;+ getImage(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="419.5" y="315" width="380" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-75" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;User&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ User(String, String, String, String, UserType): &lt;br/&gt;+ User(int, String, String, String, String, UserType): &lt;br/&gt;+ User(String, String, String, String): &lt;br/&gt;+ User(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ toString(): String&lt;br/&gt;+ setUserType(UserType): void&lt;br/&gt;+ setPhoneNumber(String): void&lt;br/&gt;+ getPhoneNumber(): String&lt;br/&gt;+ getEmail(): String&lt;br/&gt;+ getPassword(): String&lt;br/&gt;+ getCSVDetails(): String&lt;br/&gt;+ setName(String): void&lt;br/&gt;+ setPassword(String): void&lt;br/&gt;+ getIdUser(): int&lt;br/&gt;+ setEmail(String): void&lt;br/&gt;+ getUserType(): UserType&lt;br/&gt;+ getName(): String&lt;br/&gt;+ setIdUser(int): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="459.5" y="136" width="340" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-76" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
+          <mxGeometry x="850" y="96" width="790" height="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-77" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorFilmService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorFilmService(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ deleteActorFilm(int): void&lt;br/&gt;+ getAllActorFilms(): List&amp;lt;ActorFilm&amp;gt;&lt;br/&gt;+ addActorFilm(ActorFilm): void&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ updateActorFilm(ActorFilm): void&lt;br/&gt;- sendPostOrPutRequest(URL, String, ActorFilm): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="1248" y="721" width="372" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-78" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorService(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addActor(Actor): void&lt;br/&gt;+ getAllActors(): List&amp;lt;Actor&amp;gt;&lt;br/&gt;+ updateActor(Actor): void&lt;br/&gt;- sendPostOrPutRequest(URL, String, Actor): void&lt;br/&gt;+ deleteActor(int): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="1261" y="971" width="346" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-79" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmService(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getAllCategories(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getMoviesByRegizorId(int): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ getMoviesByProducerId(int): List&amp;lt;Film&amp;gt;&lt;br/&gt;- sendPostOrPutRequest(URL, String, Film): void&lt;br/&gt;+ getRegizorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ addFilm(Film): void&lt;br/&gt;+ getMoviesByScenaristId(int): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ getActorNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ deleteFilm(int): void&lt;br/&gt;+ getScenaristNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ updateFilm(Film): void&lt;br/&gt;+ getAllFilms(): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ getFilteredFilms(String, String, String): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ getProducerNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ searchFilmByTitle(String): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ getAllMovieTypes(): List&amp;lt;String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="874" y="136" width="340" height="448" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-80" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ProducerService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ProducerService(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ getMoviesByProducerId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ deleteProducer(int): void&lt;br/&gt;- sendPostOrPutRequest(URL, String, Producer): void&lt;br/&gt;+ addProducer(Producer): void&lt;br/&gt;+ getAllProducers(): List&amp;lt;Producer&amp;gt;&lt;br/&gt;+ getAllProducerNames(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ updateProducer(Producer): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="860" y="911" width="368" height="256" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-81" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RegizorService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ RegizorService(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addRegizor(Regizor): void&lt;br/&gt;+ getMoviesByRegizorId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;br/&gt;+ deleteRegizor(int): void&lt;br/&gt;- sendPostOrPutRequest(URL, String, Regizor): void&lt;br/&gt;+ updateRegizor(Regizor): void&lt;br/&gt;+ getAllRegizors(): List&amp;lt;Regizor&amp;gt;&lt;br/&gt;+ getAllRegizorNames(): List&amp;lt;String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="864.5" y="621" width="359" height="256" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-82" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ScenaristService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ScenaristService(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addScenarist(Scenarist): void&lt;br/&gt;+ deleteScenarist(int): void&lt;br/&gt;+ updateScenarist(Scenarist): void&lt;br/&gt;+ getMoviesByScenaristId(int): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getAllScenarists(): List&amp;lt;Scenarist&amp;gt;&lt;br/&gt;- sendPostOrPutRequest(URL, String, Scenarist): void&lt;br/&gt;+ getAllScenaristNames(): List&amp;lt;String&amp;gt;&lt;br/&gt;+ getMovieNameMap(): Map&amp;lt;Integer, String&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="1234" y="141" width="370" height="256" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-83" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;UserService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserService(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ addUser(User): void&lt;br/&gt;- sendPostOrPutRequest(URL, String, User): void&lt;br/&gt;+ exportToCSV(): void&lt;br/&gt;+ getAllUsers(): List&amp;lt;User&amp;gt;&lt;br/&gt;+ filterUsersByType(UserType): List&amp;lt;User&amp;gt;&lt;br/&gt;+ updateUser(User): void&lt;br/&gt;+ deleteUser(int): void&lt;br/&gt;+ login(String, String): User&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="1248.5" y="431" width="341" height="256" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-84" value="Service" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="874" y="110" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-85" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="110" y="827" width="300" height="313" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-86" value="Utils" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="851" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-87" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;LanguageManager&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- LanguageManager(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ setLanguage(String): void&lt;br/&gt;- notifyObservers(): void&lt;br/&gt;+ addObserver(Runnable): void&lt;br/&gt;+ getString(String): String&lt;br/&gt;+ removeObserver(Runnable): void&lt;br/&gt;+ getInstance(): LanguageManager&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cdeb8b;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="126.5" y="900" width="250" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-88" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=30;tabHeight=20;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="80" y="1240" width="1700" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-105" value="Exporter" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="90" y="1270" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-106" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="80" y="1930" width="1640" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-107" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorFilmViewModel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorFilmViewModel(List&amp;lt;ActorFilm&amp;gt;): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getActorFilms(): List&amp;lt;ActorFilm&amp;gt;&lt;br/&gt;+ setActorFilms(List&amp;lt;ActorFilm&amp;gt;): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffff88;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="868.5" y="2076" width="291" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-108" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorViewModel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorViewModel(List&amp;lt;Actor&amp;gt;, Map&amp;lt;Integer, String&amp;gt;): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getMovieNameById(int): String&lt;br/&gt;+ getActorsAsMaps(): List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;&lt;br/&gt;+ getActors(): List&amp;lt;Actor&amp;gt;&lt;br/&gt;+ setActors(List&amp;lt;Actor&amp;gt;): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffff88;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="2292" width="370" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-109" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmViewModel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmViewModel(List&amp;lt;Film&amp;gt;, Map&amp;lt;Integer, String&amp;gt;): &lt;br/&gt;+ FilmViewModel(List&amp;lt;Film&amp;gt;, Map&amp;lt;Integer, String&amp;gt;, Map&amp;lt;Integer, String&amp;gt;, Map&amp;lt;Integer, String&amp;gt;, Map&amp;lt;Integer, String&amp;gt;): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getRegizorNameById(int): String&lt;br/&gt;+ getProducerNameById(int): String&lt;br/&gt;+ getFilms(): List&amp;lt;Film&amp;gt;&lt;br/&gt;+ getScenaristNameById(int): String&lt;br/&gt;+ setFilms(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;+ getActorNameById(int): String&lt;br/&gt;+ getFilmsAsMaps(): List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffff88;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="321.5" y="2004" width="424" height="256" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-110" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Observable&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Observable(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getObserversList(): List&amp;lt;Observer&amp;gt;&lt;br/&gt;+ setObserversList(List&amp;lt;Observer&amp;gt;): void&lt;br/&gt;+ add(Observer): void&lt;br/&gt;+ delete(Observer): void&lt;br/&gt;+ notifyObservers(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="147.5" y="1720" width="293" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-111" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;Observer&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ update(Observable): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#cce5ff;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="634.5" y="1772.5" width="203" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-112" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ProducerViewModel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ProducerViewModel(List&amp;lt;Producer&amp;gt;, Map&amp;lt;Integer, String&amp;gt;): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getProducers(): List&amp;lt;Producer&amp;gt;&lt;br/&gt;+ setProducers(List&amp;lt;Producer&amp;gt;): void&lt;br/&gt;+ getMovieNameById(int): String&lt;br/&gt;+ getProducersAsMaps(): List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffff88;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="964.5" y="2292" width="309.5" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-113" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RegizorViewModel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ RegizorViewModel(List&amp;lt;Regizor&amp;gt;, Map&amp;lt;Integer, String&amp;gt;): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getRegizorsAsMaps(): List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;&lt;br/&gt;+ setRegizors(List&amp;lt;Regizor&amp;gt;): void&lt;br/&gt;+ getRegizors(): List&amp;lt;Regizor&amp;gt;&lt;br/&gt;+ getMovieNameById(int): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffff88;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="89.5" y="2292" width="408" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-114" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ScenaristViewModel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ScenaristViewModel(List&amp;lt;Scenarist&amp;gt;, Map&amp;lt;Integer, String&amp;gt;): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getMovieNameById(int): String&lt;br/&gt;+ setScenarists(List&amp;lt;Scenarist&amp;gt;): void&lt;br/&gt;+ getScenarists(): List&amp;lt;Scenarist&amp;gt;&lt;br/&gt;+ getScenaristsAsMaps(): List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffff88;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="558.5" y="2292" width="351.5" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-115" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;UserViewModel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserViewModel(List&amp;lt;User&amp;gt;): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getUsers(): List&amp;lt;User&amp;gt;&lt;br/&gt;+ setUsers(List&amp;lt;User&amp;gt;): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffff88;strokeColor=#36393d;" parent="1" vertex="1">
+          <mxGeometry x="1378.5" y="2076" width="230" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-116" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-107" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1013.5" y="1972" />
+              <mxPoint x="293.5" y="1972" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-117" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-108" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1340" y="2292" />
+              <mxPoint x="1340" y="1972" />
+              <mxPoint x="294" y="1972" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-118" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-109" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="533.5" y="1972" />
+              <mxPoint x="293.5" y="1972" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-119" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-112" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1253.5" y="1972" />
+              <mxPoint x="293.5" y="1972" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-120" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-113" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-121" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-114" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="773.5" y="1972" />
+              <mxPoint x="293.5" y="1972" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-122" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-115" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1493.5" y="1972" />
+              <mxPoint x="293.5" y="1972" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-123" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="YO33yR6jzbwB4eaQM9jH-111" target="YO33yR6jzbwB4eaQM9jH-110" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="574.5" y="2061" as="sourcePoint" />
+            <mxPoint x="734.5" y="2061" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YO33yR6jzbwB4eaQM9jH-124" value="ViewModel" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="89.5" y="1960" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-20" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br/&gt;&lt;b&gt;ExportFormat&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ export(List&amp;lt;?&amp;gt;, String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="113" y="1350" width="224" height="79" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-21" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ExportFormatCSV&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ExportFormatCSV(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ export(List&amp;lt;?&amp;gt;, String): void&lt;br/&gt;- getCSVLine(Object): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="393" y="1525" width="224" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-22" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ExportFormatDOC&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ExportFormatDOC(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ export(List&amp;lt;?&amp;gt;, String): void&lt;br/&gt;- getFormattedLine(Object): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="940" y="1525" width="250" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-23" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ExportFormatJSON&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ExportFormatJSON(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ export(List&amp;lt;?&amp;gt;, String): void&lt;br/&gt;- getFormattedLine(Object): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="660" y="1525" width="250" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-24" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ExportFormatXML&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ExportFormatXML(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- getFormattedLine(Object): String&lt;br/&gt;+ export(List&amp;lt;?&amp;gt;, String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#eeeeee;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="100" y="1525" width="250" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-25" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=1;startArrow=none;endArrow=block;endSize=12;strokeColor=#008200;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.001;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-21" target="KHL_aMxsqRjhSEcLfK2w-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="505" y="1501" />
+              <mxPoint x="225" y="1501" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-26" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=1;startArrow=none;endArrow=block;endSize=12;strokeColor=#008200;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.001;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-22" target="KHL_aMxsqRjhSEcLfK2w-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1065" y="1501" />
+              <mxPoint x="225" y="1501" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-27" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=1;startArrow=none;endArrow=block;endSize=12;strokeColor=#008200;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.001;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-23" target="KHL_aMxsqRjhSEcLfK2w-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="785" y="1501" />
+              <mxPoint x="225" y="1501" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-28" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=1;startArrow=none;endArrow=block;endSize=12;strokeColor=#008200;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-24" target="KHL_aMxsqRjhSEcLfK2w-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-34" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Exporter&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ Exporter(ExportFormat): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ exportData(List&amp;lt;?&amp;gt;, String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1351.5" y="1340" width="253" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-35" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ExporterFilm&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ExporterFilm(ExportFormat): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ exportData(List&amp;lt;?&amp;gt;, String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1511.5" y="1540" width="253" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-36" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ExporterUser&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ExporterUser(ExportFormat): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ exportData(List&amp;lt;?&amp;gt;, String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1222.5" y="1540" width="253" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-37" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-35" target="KHL_aMxsqRjhSEcLfK2w-34">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1638.5" y="1490" />
+              <mxPoint x="1478.5" y="1490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-38" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.500;entryY=1.000;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-36" target="KHL_aMxsqRjhSEcLfK2w-34">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-39" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FactoryExporter&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FactoryExporter(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ create(ExportFormat): Exporter&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="374" y="1337.5" width="240" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-40" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FactoryExporterFilm&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FactoryExporterFilm(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ create(ExportFormat): Exporter&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="704" y="1337.5" width="240" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-41" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FactoryExporterUser&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FactoryExporterUser(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ create(ExportFormat): Exporter&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1034" y="1337.5" width="240" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-42" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.500;exitY=0.000;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-40" target="KHL_aMxsqRjhSEcLfK2w-39">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="824" y="1307.5" />
+              <mxPoint x="494" y="1307.5" />
+            </Array>
+            <mxPoint x="884" y="1237.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KHL_aMxsqRjhSEcLfK2w-43" value="" style="html=1;rounded=1;edgeStyle=orthogonalEdgeStyle;dashed=0;startArrow=none;endArrow=block;endSize=12;strokeColor=#000082;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="KHL_aMxsqRjhSEcLfK2w-41" target="KHL_aMxsqRjhSEcLfK2w-39">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1154" y="1437.5" />
+              <mxPoint x="1159" y="1437.5" />
+              <mxPoint x="1159" y="1467.5" />
+              <mxPoint x="494" y="1467.5" />
+            </Array>
+            <mxPoint x="1159" y="1257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="SS7A4-HXsm1Hp_AfhpvB" name="View">
+    <mxGraphModel dx="2084" dy="1140" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n3HIcFqbCsjpHD7Px0AV-1" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="130" y="50" width="1300" height="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-10" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getDeleteButton(): JButton&lt;br/&gt;+ showActorInputDialog(String, String[], String[]): Object[]&lt;br/&gt;+ getEditButton(): JButton&lt;br/&gt;+ getTitleLabel(): JLabel&lt;br/&gt;- setupImageRenderer(): void&lt;br/&gt;+ getTable(): JTable&lt;br/&gt;- setupUI(): void&lt;br/&gt;- updateTexts(): void&lt;br/&gt;+ getAddButton(): JButton&lt;br/&gt;+ update(Observable): void&lt;br/&gt;+ showConfirmationDialog(String, String): boolean&lt;br/&gt;+ getBackButton(): JButton&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;- loadImagesInBackground(List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;, DefaultTableModel): void&lt;br/&gt;+ getTableModel(): DefaultTableModel&lt;br/&gt;- toImageIcon(String): ImageIcon?&lt;br/&gt;+ showMessage(String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="660" y="1200" width="479" height="474" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-11" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DistributionView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ DistributionView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getActorOperationsButton(): JButton&lt;br/&gt;- setupUI(): void&lt;br/&gt;- createStyledButton(String): JButton&lt;br/&gt;+ getProducerOperationsButton(): JButton&lt;br/&gt;+ getScenaristOperationsButton(): JButton&lt;br/&gt;+ getRegizorOperationsButton(): JButton&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;+ getMovieOperationsButton(): JButton&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="150" y="310" width="277" height="258" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-12" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ update(Observable): void&lt;br/&gt;+ showFilterDialog(String[], String[]): String[]&lt;br/&gt;+ showTable(String, String[][], String[]): void&lt;br/&gt;+ getAddButton(): JButton&lt;br/&gt;+ getTitleLabel(): JLabel&lt;br/&gt;+ showFilterDialogWithFormat(String[]): String[]&lt;br/&gt;- loadImagesInBackground(List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;, DefaultTableModel): void&lt;br/&gt;+ showFilmInputDialog(String, String[], String[], String[], String[], String[], String[], String[]): String[]&lt;br/&gt;+ getFilterButton(): JButton&lt;br/&gt;+ getEditButton(): JButton&lt;br/&gt;+ getActorTextFieldValues(): String[]&lt;br/&gt;+ getBackButton(): JButton&lt;br/&gt;+ showMessage(String): void&lt;br/&gt;+ getTable(): JTable&lt;br/&gt;+ getSearchTextField(): JTextField&lt;br/&gt;+ getDeleteButton(): JButton&lt;br/&gt;+ showConfirmationDialog(String, String): boolean&lt;br/&gt;+ getSearchButton(): JButton&lt;br/&gt;+ getTableModel(): DefaultTableModel&lt;br/&gt;- setupUI(): void&lt;br/&gt;- updateTexts(): void&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;- setupImageRenderer(): void&lt;br/&gt;- toImageIcon(String): ImageIcon?&lt;br/&gt;+ getSaveButton(): JButton&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1060" width="479" height="630" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-13" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmViewManager&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmViewManager(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- setupImageRenderer(): void&lt;br/&gt;+ getTable(): JTable&lt;br/&gt;+ showTable(String, String[][], String[]): void&lt;br/&gt;- toImageIcon(String): ImageIcon?&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;+ getSearchButton(): JButton&lt;br/&gt;+ getStatisticsButton(): JButton&lt;br/&gt;+ update(Observable): void&lt;br/&gt;+ showFilterDialogWithFormat(String[]): String[]&lt;br/&gt;+ getTableModel(): DefaultTableModel&lt;br/&gt;+ getSaveButton(): JButton&lt;br/&gt;+ getFilterButton(): JButton&lt;br/&gt;+ showFilterDialog(String[], String[]): String[]&lt;br/&gt;+ getSearchTextField(): JTextField&lt;br/&gt;- setupUI(): void&lt;br/&gt;+ showMoviesByCategoryStatistics(Map&amp;lt;String, Long&amp;gt;, long): void&lt;br/&gt;- loadImagesInBackground(List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;, DefaultTableModel): void&lt;br/&gt;+ getBackButton(): JButton&lt;br/&gt;+ showConfirmationDialog(String, String): boolean&lt;br/&gt;- updateTexts(): void&lt;br/&gt;+ getTitleLabel(): JLabel&lt;br/&gt;+ showMessage(String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="920" y="590" width="479" height="594" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-14" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;MainView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ MainView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getLoginButton(): JButton&lt;br/&gt;+ getPasswordField(): JPasswordField&lt;br/&gt;+ getEmailField(): JTextField&lt;br/&gt;- updateTexts(): void&lt;br/&gt;- setupUI(): void&lt;br/&gt;+ showMessage(String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="147" y="90" width="272" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-15" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ProducerView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ProducerView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getDeleteButton(): JButton&lt;br/&gt;+ update(Observable): void&lt;br/&gt;+ getBackButton(): JButton&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;+ getTableModel(): DefaultTableModel&lt;br/&gt;+ getTable(): JTable&lt;br/&gt;+ showProducerInputDialog(String, String[]): Object[]&lt;br/&gt;+ getEditButton(): JButton&lt;br/&gt;+ showMessage(String): void&lt;br/&gt;- setupUI(): void&lt;br/&gt;+ getTitleLabel(): JLabel&lt;br/&gt;- updateTexts(): void&lt;br/&gt;+ getAddButton(): JButton&lt;br/&gt;+ showConfirmationDialog(String, String): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="147" y="598" width="368" height="402" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-16" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RegizorView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ RegizorView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- toImageIcon(String): ImageIcon?&lt;br/&gt;- setupImageRenderer(): void&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;+ getEditButton(): JButton&lt;br/&gt;- updateTexts(): void&lt;br/&gt;+ getBackButton(): JButton&lt;br/&gt;+ getTableModel(): DefaultTableModel&lt;br/&gt;+ getTitleLabel(): JLabel&lt;br/&gt;- setupUI(): void&lt;br/&gt;+ update(Observable): void&lt;br/&gt;+ getTable(): JTable&lt;br/&gt;+ showMessage(String): void&lt;br/&gt;+ showRegizorInputDialog(String, String[]): Object[]&lt;br/&gt;- loadImagesInBackground(List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;, DefaultTableModel): void&lt;br/&gt;+ showConfirmationDialog(String, String): boolean&lt;br/&gt;+ getAddButton(): JButton&lt;br/&gt;+ getDeleteButton(): JButton&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="870" y="90" width="400" height="474" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-17" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ScenaristView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ScenaristView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ getDeleteButton(): JButton&lt;br/&gt;+ update(Observable): void&lt;br/&gt;- setupUI(): void&lt;br/&gt;+ getTableModel(): DefaultTableModel&lt;br/&gt;+ showScenaristInputDialog(String, String[]): Object[]&lt;br/&gt;+ getEditButton(): JButton&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;+ getTitleLabel(): JLabel&lt;br/&gt;- updateTexts(): void&lt;br/&gt;- toImageIcon(String): ImageIcon?&lt;br/&gt;+ showConfirmationDialog(String, String): boolean&lt;br/&gt;- loadImagesInBackground(List&amp;lt;Map&amp;lt;String, Object&amp;gt;&amp;gt;, DefaultTableModel): void&lt;br/&gt;+ getTable(): JTable&lt;br/&gt;+ getAddButton(): JButton&lt;br/&gt;+ showMessage(String): void&lt;br/&gt;+ getBackButton(): JButton&lt;br/&gt;- setupImageRenderer(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="460" y="90" width="380" height="474" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-18" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;UserView&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserView(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ showUserInputDialog(String, String[]): String[]&lt;br/&gt;- setupUI(): void&lt;br/&gt;+ showMessage(String): void&lt;br/&gt;+ getFilterButton(): JButton&lt;br/&gt;+ getDeleteButton(): JButton&lt;br/&gt;+ getAllUsersButton(): JButton&lt;br/&gt;+ showUserTypeSelectionDialog(String): String&lt;br/&gt;+ getEditButton(): JButton&lt;br/&gt;+ update(Observable): void&lt;br/&gt;+ getTable(): JTable&lt;br/&gt;+ showConfirmationDialog(String, String): boolean&lt;br/&gt;+ getExportButton(): JButton&lt;br/&gt;- updateTexts(): void&lt;br/&gt;+ getLogoutButton(): JButton&lt;br/&gt;+ getAddButton(): JButton&lt;br/&gt;+ getTableModel(): DefaultTableModel&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="540" y="598" width="350" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="J_IiX6ujKT5Q3xMoQLA1-19" value="View" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="64" width="80" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="hF125BtTCckfS-BehGCi" name="Controller">
+    <mxGraphModel dx="1489" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-1" value="" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="190" y="60" width="1140" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-2" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ActorController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ActorController(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- handleLogout(): void&lt;br/&gt;- setupListeners(): void&lt;br/&gt;- addActor(): void&lt;br/&gt;- handleBack(): void&lt;br/&gt;- loadActors(): void&lt;br/&gt;- editActor(): void&lt;br/&gt;- deleteActor(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="408" y="110" width="182" height="233" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-3" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DistributionController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ DistributionController(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- setupListeners(): void&lt;br/&gt;- openActorView(): void&lt;br/&gt;- openFilmView(): void&lt;br/&gt;- handleLogout(): void&lt;br/&gt;- openProducerView(): void&lt;br/&gt;- openScenaristView(): void&lt;br/&gt;- openRegizorView(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="827" y="110" width="219" height="233" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-4" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmController(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- filterFilms(): void&lt;br/&gt;- handleBack(): void&lt;br/&gt;- saveAsDOC(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- saveAsCSV(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- handleLogout(): void&lt;br/&gt;- setupListeners(): void&lt;br/&gt;- loadFilms(): void&lt;br/&gt;- addFilm(): void&lt;br/&gt;- searchFilm(): void&lt;br/&gt;- editFilm(): void&lt;br/&gt;- deleteFilm(): void&lt;br/&gt;- saveAsXML(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- saveAsJSON(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- saveFilms(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="110" width="237" height="401" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-5" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FilmControllerManager&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ FilmControllerManager(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- saveAsDOC(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- handleBack(): void&lt;br/&gt;- showStatistics(): void&lt;br/&gt;- setupListeners(): void&lt;br/&gt;- saveAsXML(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- loadFilms(): void&lt;br/&gt;- filterFilms(): void&lt;br/&gt;- saveFilms(): void&lt;br/&gt;- saveAsCSV(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- saveAsJSON(List&amp;lt;Film&amp;gt;): void&lt;br/&gt;- handleLogout(): void&lt;br/&gt;- searchFilm(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="200" y="360" width="237" height="353" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-6" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;MainController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ MainController(MainView): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- setupListeners(): void&lt;br/&gt;- handleLogin(): void&lt;br/&gt;- openUserSpecificWindow(String): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="940" y="540" width="286" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-7" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ProducerController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ProducerController(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- loadProducers(): void&lt;br/&gt;- editProducer(): void&lt;br/&gt;- handleBack(): void&lt;br/&gt;- handleLogout(): void&lt;br/&gt;- setupListeners(): void&lt;br/&gt;- addProducer(): void&lt;br/&gt;- deleteProducer(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="608.5" y="110" width="200" height="233" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-8" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RegizorController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ RegizorController(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- handleLogout(): void&lt;br/&gt;- loadRegizors(): void&lt;br/&gt;- deleteRegizor(): void&lt;br/&gt;- setupListeners(): void&lt;br/&gt;- editRegizor(): void&lt;br/&gt;- addRegizor(): void&lt;br/&gt;- handleBack(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="200" y="110" width="188" height="233" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-9" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ScenaristController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ ScenaristController(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- handleBack(): void&lt;br/&gt;- setupListeners(): void&lt;br/&gt;- addScenarist(): void&lt;br/&gt;- deleteScenarist(): void&lt;br/&gt;- loadScenarists(): void&lt;br/&gt;- handleLogout(): void&lt;br/&gt;- editScenarist(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="680" y="360" width="201" height="233" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-10" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;UserController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;+ UserController(): &lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0 0 0 4px;line-height:1.6;&quot;&gt;- editUser(): void&lt;br/&gt;- exportToCSV(): void&lt;br/&gt;- filterUsersByType(): void&lt;br/&gt;- deleteUser(): void&lt;br/&gt;- addUser(): void&lt;br/&gt;- handleLogout(): void&lt;br/&gt;- loadUsers(): void&lt;br/&gt;- setupListeners(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=14;fontFamily=Helvetica;html=1;rounded=0;shadow=0;comic=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="460" y="360" width="201" height="257" as="geometry" />
+        </mxCell>
+        <mxCell id="ObYq8XhCmdpoSPJQ_vQe-11" value="Controller" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="80" width="80" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

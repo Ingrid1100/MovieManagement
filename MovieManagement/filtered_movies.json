@@ -1,0 +1,26 @@
+[
+    {
+    "Title": "Titanic",
+    "ReleaseDate": "1997-12-19",
+    "MovieType": "artistic",
+    "Category": "romance"
+  },
+    {
+    "Title": "The Notebook",
+    "ReleaseDate": "2004-06-25",
+    "MovieType": "artistic",
+    "Category": "romance"
+  },
+    {
+    "Title": "Gossip Girl",
+    "ReleaseDate": "2007-09-19",
+    "MovieType": "serial",
+    "Category": "romance"
+  },
+    {
+    "Title": "The Vampie Diaries",
+    "ReleaseDate": "2009-09-10",
+    "MovieType": "serial",
+    "Category": "romance"
+  }
+]
